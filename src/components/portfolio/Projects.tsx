@@ -11,7 +11,7 @@ const projects = [
     desc: "Servicio de tarjetas de fidelidad para negocios locales, con app movil en tiendas y panel web.",
     image: p5,
     tags: ["Next.js", "TypeScript", "Supabase", "AWS", "Node.js","React Native", "Expo", "TailwindCSS","Appstore", "Play Store","Stripe"],
-    demo: "https://example.com",
+    demo: "https://kippo.lat",
     repo: "#",
     isDevelopment: false,
     isPublic: false,
