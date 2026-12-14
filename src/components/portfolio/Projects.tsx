@@ -2,25 +2,49 @@ import { ExternalLink, Github } from "lucide-react";
 import p1 from "@/assets/project-1.png";
 import p2 from "@/assets/project-2.png";
 import p3 from "@/assets/project-3.png";
+import p4 from "@/assets/project-4.png";
+import p5 from "@/assets/project-5.png";
 
 const projects = [
+  {
+    title: "Kippo Loyalty",
+    desc: "Servicio de tarjetas de fidelidad para negocios locales, con app movil en tiendas y panel web.",
+    image: p5,
+    tags: ["Next.js", "TypeScript", "Supabase", "AWS", "Node.js","React Native", "Expo", "TailwindCSS","Appstore", "Play Store","Stripe"],
+    demo: "https://example.com",
+    repo: "#",
+    isDevelopment: false,
+    isPublic: false,
+  },
+  {
+    title: "Aelith Studio",
+    desc: "Sitio web de mi propia agencia de desarrollo",
+    image: p4,
+    tags: ["Vite","React", "TypeScript", "AWS"],
+    demo: "https://www.aelithstudio.com/",
+    repo: "#",
+    isDevelopment: false,
+    isPublic: false,
+  },
   {
     title: "Nexus Vault",
     desc: "Plataforma de Esport para gestion de torneos y competiciones P2P en tiempo real.",
     image: p1,
     tags: ["Next.js", "TypeScript", "Supabase", "AWS", "Node.js"],
     demo: "https://example.com",
-    repo: "https://github.com",
+    repo: "#",
     isDevelopment: true,
+    isPublic: false,
   },
   {
     title: "Nuvly",
     desc: "App web POS para cafeterias y negocios pequeños, multisucursal.",
     image: p2,
-    tags: ["Next.js", "TypeScript", "Supabase"],
+    tags: ["Next.js", "TypeScript", "Supabase","AWS", "Node.js","TailwindCSS","Stripe"],
     demo: "https://nuvly.mx",
     repo: "https://github.com/DariethJasso/vento-front-end",
     isDevelopment: false,
+    isPublic: true,
   },
   {
     title: "Imperio Royale",
@@ -28,8 +52,9 @@ const projects = [
     image: p3,
     tags: ["Next.js", "TypeScript", "Supabase", "Google ADS"],
     demo: "https://imperio-royale-six.vercel.app",
-    repo: "#",
+    repo: "https://github.com/DariethJasso/imperio-royale",
     isDevelopment: false,
+    isPublic: true,
   },
 ];
 
@@ -99,7 +124,9 @@ const Projects = () => {
                       >
                         <ExternalLink className="h-4 w-4" /> Demo
                       </a>
-                      <a
+                      {
+                        p.isPublic && (
+                          <a
                         href={p.repo}
                         target="_blank"
                         rel="noreferrer"
@@ -107,6 +134,8 @@ const Projects = () => {
                       >
                         <Github className="h-4 w-4" /> Código
                       </a>
+                        )
+                      }
                     </div>
                   )
                 }

@@ -10,15 +10,21 @@ const stats = [
 const timeline = [
   {
     icon: Briefcase,
+    title: "Founder & Software Engineer",
+    place: "Kippo Loyalty · Octubre 2026 — Presente",
+    desc: "Fundeé y lidero el desarrollo de una plataforma de fidelización para negocios locales, con app móvil y panel web. Usando servicios en la nube como AWS y Supabase, y tecnologías como Next.js, React Native y Stripe.",
+  },
+  {
+    icon: Briefcase,
     title: "Founder & Lead Developer",
     place: "Nexus Vault · Abril 2026 — Presente",
-    desc: "Lidero el desarrollo de plataformas SaaS escalables con React, Node.js y AWS.",
+    desc: "Lidero el desarrollo de plataformas SaaS escalables con React, Node.js y AWS. Implemento soluciones de backend y frontend, optimizando la experiencia del usuario y la eficiencia del sistema.",
   },
   {
     icon: Briefcase,
     title: "Full-Stack Developer",
     place: "Wallavi · Enero 2024 — Abril 2026",
-    desc: "Construí dashboards de analítica en tiempo real y APIs REST/GraphQL.",
+    desc: "Construí, actualicé y mantuve aplicaciones web y móviles, integrando APIs y servicios en la nube. Tambien implementacion de Agentes de IA. Trabajé con equipos multidisciplinarios para entregar productos de alta calidad.",
   },
   {
     icon: Briefcase,
